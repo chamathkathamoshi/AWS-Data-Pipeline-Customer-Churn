@@ -24,7 +24,7 @@ logger.info("Starting Glue Job: Reading from S3 Data Catalog")
 # ---- 1. READ FROM S3 --------------------------------------------------------------------------------------------
 raw_dyf = glueContext.create_dynamic_frame.from_catalog(
     database="customer-churn-s3-glue-database",
-    table_name="data_engineering_cw_2507577",
+    table_name="data_engineering",
     transformation_ctx="raw_dyf"
 )
 
